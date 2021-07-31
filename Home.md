@@ -4,3 +4,4 @@ Assertion context:
 
 -   response (HTTP response)
 -   document (DOM selector)
+- visual (Screenshot pixel match)
