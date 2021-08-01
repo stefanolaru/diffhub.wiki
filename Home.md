@@ -6,6 +6,8 @@ Assertion context:
 -   document (DOM selector) - phase 2
 - visual (Screenshot pixel match) - phase 3
 
+Assertions use Jest expect https://jestjs.io/docs/expect
+
 
 Project
 - environments (default)
