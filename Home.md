@@ -3,8 +3,9 @@ There's no wiki for now, just some notes.
 Assertion context:
 
 -   response (HTTP response)
--   document (DOM selector) - phase 2
-- visual (Screenshot pixel match) - phase 3
+-  console (browser console)
+-   document (DOM selector)
+- visual (Screenshot pixel match) - phase 2
 
 Assertions use Jest expect https://jestjs.io/docs/expect
 
